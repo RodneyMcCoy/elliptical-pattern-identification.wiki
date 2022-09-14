@@ -7,6 +7,7 @@ Listed here are all of the things that need to be implemented for our capstone p
 
 We need to actually see what work has been done before we can define what we need to work on. What is below, is what i assume we will be doing in the future
 
+* Do work idk. Ill hopefully put stuff here in the coming week or two when we get a better idea of our project.
 
 **Small Tasks**
 * Improve file management
