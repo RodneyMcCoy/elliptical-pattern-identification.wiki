@@ -16,7 +16,7 @@ We need to actually see what work has been done before we can define what we nee
   - Make all of the sparse implementation that is probably split between multiple repositories, and some that we might not have, organized and placed into the src folder
   - Actual produce repository level documentation, that explains what the heck each file and function is supposed to do
 - GUI
-  - IDK how to work tinker. But it would be good for us to make one comprehensive gui application that has all of the features in one
+  - IDK how to work tkinter. But it would be good for us to make one comprehensive gui application that has all of the features in one
 
 
 
